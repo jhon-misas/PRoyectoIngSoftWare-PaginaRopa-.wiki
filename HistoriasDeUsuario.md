@@ -1,4 +1,4 @@
-nombre | ver detalle de producto |
+ nombre | ver detalle de producto |
 -------|-------------------------|
 descripción | como dueño de la tienda quiero que mis clientes puedan ver la descripción detallada de una prenda para facilitar la decisión de compra |
 
