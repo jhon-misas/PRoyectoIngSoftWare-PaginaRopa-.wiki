@@ -1,7 +1,8 @@
-|nombre| Registro e inicio de sesión |
+|nombre| Registro de usuario  |
 |------|-----------------------------|
-|descripción|como dueño de la tienda quiero que mis usuarios creen una cuenta e inicie sesión, para guardar sus datos, preferencias y pedidos|
+|descripción|Como cliente, quiero crear una cuenta utilizando mi correo electrónico y contraseña para guardar mis datos y realizar compras en la tienda|
 |-----------|--------------------------------------------------------------------------------------------------------------------------------|
-|criterios de aceptación| registro con correo y contraseña |
-|-----------------------| recuperación de contraseña por correo |
+|criterios de aceptación| El usuario puede registrarse con correo electrónico y contraseña.|
+|-----------------------| El sistema debe validar que el correo no esté registrado previamente |
+|-----------------------| El usuario debe recibir un mensaje cuando el registro sea exitoso |
 
