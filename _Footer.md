@@ -4,5 +4,7 @@
 |-----------| -------------------------------------------------------------------------------------------------------------------------------|
 |criterios de aceptación| poder crear un producto con fotos, detalle y precios|
 |-----------------------|------------------------------------------------------|
-|-----------------------| poder editar cualquier campo del producto |
-|-----------------------| Al agotarse, el producto se marca automáticamente como no disponible|
+|-----------------------| El administrador puede agregar productos con foto, nombre, descripción, precio y talla.|
+|-----------------------| El administrador puede editar la información de un producto.|
+|-----------------------| El administrador puede actualizar la disponibilidad o cantidad de un producto.|
+|-----------------------| Cuando un producto no esté disponible, debe mostrarse como agotado |
