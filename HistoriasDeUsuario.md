@@ -1,7 +1,10 @@
  nombre | ver detalle de producto |
 -------|-------------------------|
-descripción | como dueño de la tienda quiero que mis clientes puedan ver la descripción detallada de una prenda para facilitar la decisión de compra |
+descripción | Como cliente, quiero ver la información detallada de una prenda para conocer sus características y tomar una mejor decisión de compra. |
 
-|criterios de aceptación | cuando el cliente este scrolleando en la página web y encuentre una prenda de su gusto, entre y haya una opción llamada descripción en donde muestre la composición de tela y su origen |
+|criterios de aceptación | El cliente puede seleccionar una prenda desde el catálogo. |
+|------------------------| Al seleccionar la prenda, puede ver su descripción |
+|------------------------| Puede visualizar información como talla, precio y disponibilidad|
+|------------------------| Puede conocer detalles como el material o composición de la prenda |
 --------|--------------------------------------------------------------------------------------------------------------------------------------------|
 
