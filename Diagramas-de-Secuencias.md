@@ -1,2 +1,0 @@
-[Gestionar Inventario](DIAINV)
-
