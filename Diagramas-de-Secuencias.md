@@ -1,1 +1,1 @@
-[Gestionar Inventario](<img width="570" height="600" alt="image" src="https://github.com/user-attachments/assets/fa3b74d1-e39e-451c-9199-efd13deace90" />)
+![Gestionar](<img width="570" height="600" alt="image" src="https://github.com/user-attachments/assets/2ff4f503-73c5-48e5-856d-b34065a0c141" />)
