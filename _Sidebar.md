@@ -2,14 +2,17 @@
 ## Historias De Usuario
 * [HU](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/HistoriasDeUsuario..)
 
-## UserFlow
-* [UF](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/UserFlow)
+## Diagrama UserFlow
+* [DUF](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/UserFlow)
 
 ## MuckUps
 * [Pagina Principal](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaPrincipal)
 * [Pagina Catalogo](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaCatalogo)
 * [Pagina Carrito](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaCarrito)
 * [Pagina Pago](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaPago)
+
+## Diagrama De Clases
+*[DDC](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Diagrama-De-Clases)
 
 ## Diagramas de Secuencias
 * [Gestionar De Inventario](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Gestionar-Inventario)
