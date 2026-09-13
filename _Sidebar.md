@@ -11,6 +11,9 @@
 * [Pagina Carrito](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaCarrito)
 * [Pagina Pago](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaPago)
 
+## Diagrama Entidad Relacion
+*[DER](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Diagrama-de-Entidad-Relacion)
+
 ## Diagrama De Clases
 * [DDC](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Diagrama-De-Clases)
 
@@ -21,7 +24,7 @@
 * [Proceso de Pago](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Proceso-De-Pago)
 
 ## Requerimientos No Funcionales
-*[RNF](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Requerimientos-no-funcionales)
+* [RNF](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Requerimientos-no-funcionales)
 
 
 
