@@ -1,2 +1,1 @@
-## Diagrama de Clases
-[GEstionar INV ](GEstionar INV)
+hola poner datos integrantes
