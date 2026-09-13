@@ -4,6 +4,8 @@ Rendimiento :
 * Las imágenes de los productos deben estar optimizadas en formato webP puesto que ofrece una compresión un 25-35% superior al JPEG con la misma calidad.
 * Las imágenes deben pesar entre 100 KB y 200KB
 * Los iconos de la página no deben superar los 10KB-20KB
+*El pago debe completarse en menos de 3 segundos
+
 
 Seguridad : 
 * Debe tener un protocolo HTTPS para evitar que atacantes intercepten la información 
@@ -17,6 +19,18 @@ Disponibilidad:
 
 Usabilidad y accesibilidad: 
 * El diseño debe verse bien en  móvil, tablet y escritorio.
+* El usuario debe poder llegar a cualquier producto en máximo 2 clics.
+* Un usuario nuevo debe poder completar una compra sin asistencia por la facilidad y accesibilidad de la pagina
+
+Mantenibilidad:
+* Tiempo máximo para corregir un bug crítico 24 horas.
+
+Escalabilidad: 
+* El sistema debe permitir el crecimiento en el catalogo de productos de 500 a 2.000 
+
+Compatibilidad: 
+*El sitio web debe tener compatibilidad con los navegadores principales (Chrome, Safari, edge y firefox)
+*Compatible con IOS y Android 
 
 
 
