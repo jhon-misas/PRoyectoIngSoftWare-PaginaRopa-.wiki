@@ -1,1 +1,1 @@
-[## Gestionar Inventario](Gestio)
+[Gestionar Inventario](Gestionar Inventario)
