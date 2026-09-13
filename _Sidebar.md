@@ -5,6 +5,7 @@
 * [Gestionar De Inventario](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Gestionar-Inventario)
 * [Registro De Usuario](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Registro-De-Usuario)
 * [Iniciar Sesion](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Iniciar-Sesion)
+* [Proceso de Pago](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Proceso-De-Pago)
 
 ## MuckUps
 * [Pagina Principal](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaPrincipal)
