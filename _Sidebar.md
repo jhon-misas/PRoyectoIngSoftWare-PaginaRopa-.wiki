@@ -1,3 +1,3 @@
 # Proyecto Final
 ## Diagramas de Secuencias
-[Gestionar Inventario](Gestionar Inventario)
+[Gestionar Inventario](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Gestionar-Inventario)
