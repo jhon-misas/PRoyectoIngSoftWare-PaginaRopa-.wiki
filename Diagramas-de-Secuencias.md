@@ -1,1 +1,1 @@
-[Gestionar Inventario](url)
+[Gestionar Inventario](Gestionar Inventario)
