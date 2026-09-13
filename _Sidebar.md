@@ -12,7 +12,7 @@
 * [Pagina Pago](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaPago)
 
 ## Diagrama Entidad Relacion
-*[DER](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Diagrama-de-Entidad-Relacion)
+* [DER](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Diagrama-de-Entidad-Relacion)
 
 ## Diagrama De Clases
 * [DDC](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Diagrama-De-Clases)
