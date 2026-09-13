@@ -1,1 +1,0 @@
-![Gestionar](<img width="570" height="600" alt="image" src="https://github.com/user-attachments/assets/2ff4f503-73c5-48e5-856d-b34065a0c141" />)
