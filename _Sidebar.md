@@ -7,7 +7,7 @@
 
 ## MuckUps
 * [Pagina Principal](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaPrincipal)
-* [Pagina Catalogo](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaCatalogo)
+* [Pagina Opciones](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaOpciones)
 * [Pagina Carrito](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaCarrito)
 * [Pagina Pago](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaPago)
 
