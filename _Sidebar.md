@@ -10,6 +10,7 @@
 * [Pagina Opciones](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaOpciones)
 * [Pagina Carrito](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaCarrito)
 * [Pagina Pago](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MuckUpPaginaPago)
+* [Pagina Catalogo](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/MockUpPaginaCatalogo)
 
 ## Diagrama Entidad Relacion
 * [DER](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Diagrama-de-Entidad-Relacion)
