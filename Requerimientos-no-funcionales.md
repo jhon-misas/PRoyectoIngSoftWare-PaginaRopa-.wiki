@@ -23,7 +23,7 @@
 
 | Disponibilidad | Requerimiento |
 |----------------|---------------|
-|                | El sitio debe estar disponible el 99.5% del tiempo. |
+|                | El sitio debe estar disponible el 99.9% del tiempo. |
 |                | En caso de fallo, el tiempo de recuperación no debe superar 2 horas. |
 |                | La infraestructura debe responder en milisegundos, asegurando que la tienda esté accesible las 24 horas del día, los 7 días de la semana. |
 
