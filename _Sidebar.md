@@ -33,3 +33,5 @@
 ## Gestión de riesgos
 * [GR](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Gestión-de-riesgos)
 
+## Sprint
+* [S1](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Sprint)
