@@ -27,5 +27,9 @@
 ## Requerimientos No Funcionales
 * [RNF](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Requerimientos-no-funcionales)
 
+## Gestión de configuración
+* [SCM]()
 
+## Gestión de riesgos
+* [SCM]()
 
