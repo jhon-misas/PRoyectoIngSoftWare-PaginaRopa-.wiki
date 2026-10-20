@@ -1,5 +1,3 @@
-# Gestión de configuración (SCM)
-
 ## Herramientas
 
 El equipo utiliza **Git** para controlar las versiones del código y **GitHub** para alojar el repositorio y coordinar los cambios mediante ramas y Pull Requests.
