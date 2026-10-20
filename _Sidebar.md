@@ -35,3 +35,9 @@
 
 ## Sprint
 * [S1](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Sprint)
+
+## Despliegue
+* [Render](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Despliegue)
+
+## Base De Datos
+* [Neon](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Despliegue)
