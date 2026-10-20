@@ -31,5 +31,5 @@
 * [SCM](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Gestión-de-configuración-(SCM))
 
 ## Gestión de riesgos
-* [GR]()
+* [GR](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Gestión-de-riesgos)
 
