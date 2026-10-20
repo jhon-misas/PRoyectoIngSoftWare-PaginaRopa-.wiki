@@ -31,5 +31,5 @@
 * [SCM]()
 
 ## Gestión de riesgos
-* [SCM]()
+* [GR]()
 
