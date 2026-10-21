@@ -34,7 +34,6 @@ Los mensajes de commit usan estos prefijos:
 - `feat:` para una funcionalidad nueva. Ejemplo: `feat: agregar catálogo de productos`
 - `fix:` para corregir un error. Ejemplo: `fix: corregir cálculo del total del carrito`
 - `docs:` para cambios en la documentación. Ejemplo: `docs: actualizar instrucciones de instalación`
-- `chore:` para tareas de mantenimiento. Ejemplo: `chore: actualizar dependencias`
 
 ## Proceso de Pull Request
 
