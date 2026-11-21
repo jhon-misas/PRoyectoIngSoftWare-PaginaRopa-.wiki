@@ -17,12 +17,14 @@ Tablero del proyecto: https://github.com/users/jhon-misas/projects/5
 | — | J3 · Pruebas automáticas de la API | Jhon | Abierto |
 | — | J4 · README con guía de instalación y arquitectura | Jhon | Abierto |
 | — | J5 · Retirar el frontend antiguo y versión final en main | Jhon | Abierto |
-| — | D1 · Restaurar el diseño original en React | David | Abierto |
+| — | D1 · Restaurar el diseño original en React | David | Cerrado |
 | — | D2 · Diagrama de arquitectura y herramientas en la wiki | David | Abierto |
 | — | D3 · Manual del administrador, Home y menú de la wiki | David | Abierto |
 | — | D4 · Cargar el catálogo completo | David | Abierto |
+| — | D5 · Pasarela de pagos Mercado Pago | David | Abierto |
 | — | C1 · Pruebas manuales y página Pruebas | Catalina | Abierto |
 | — | C2 · Riesgos, retos y sprints en la wiki | Catalina | Abierto |
 | — | C3 · Diapositivas de la entrega final | Catalina | Abierto |
+| — | C4 · Inicio de sesión con Google | Catalina | Abierto |
 
 (corregir número de issues) 
