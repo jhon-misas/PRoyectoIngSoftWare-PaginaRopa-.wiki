@@ -91,7 +91,7 @@ Resultado: ✅ pasó · ❌ falló (explicar en la columna Evidencia y en "Error
 ### Evidencias
 **PM-01 · Página principal**
 
-<img width="1440" height="827" alt="PM-01" src="https://github.com/user-attachments/assets/8c2499e7-c5dd-4264-a560-0eae7b6c4c13" />M-01" src="https://github.com/user-attachments/assets/8c2499e7-c5dd-4264-a560-0eae7b6c4c13" />)
+<img width="700" alt="PM-01" src="https://github.com/user-attachments/assets/8c2499e7-c5dd-4264-a560-0eae7b6c4c13" />
 
 
 
