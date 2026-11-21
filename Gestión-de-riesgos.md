@@ -15,6 +15,15 @@ Cada riesgo se evalúa según la posibilidad de que ocurra y el impacto que tend
 | 7 | No se termina la integración de la pasarela de pago. | Muy probable | Mayor | Muy alto | **Mitigar:** priorizar la integración, definir qué debe quedar listo para la entrega y probar el flujo de pago. | Pendiente: falta integrar la pasarela de pago. |
 | 8 | No se termina la autenticación de usuarios con Google. | Muy probable | Moderado | Alto | **Mitigar:** definir el alcance de la autenticación, configurar las credenciales necesarias y probar el inicio de sesión. | Pendiente: falta integrar la autenticación con Google. |
 | 9 | Las opciones de administración de productos quedan incompletas. | Muy probable | Moderado | Alto | **Mitigar:** priorizar las funciones administrativas y comprobar que permitan agregar, consultar, actualizar y eliminar productos. | Pendiente: faltan opciones del administrador para agregar, consultar, actualizar y eliminar productos. |
+| R+1 | La migración a React rompe funciones que ya servían | Media | Alto | Mitigar: el frontend viejo se mantuvo hasta terminar, y se repitió la lista de pruebas del segundo avance | Ocurrió parcialmente (se perdió el diseño); se corrigió restaurando el diseño original |
+| R+2 | Poca experiencia del equipo con React | Alta | Medio | Mitigar: guía paso a paso con código base y revisión cruzada de cada Pull Request | Controlado |
+| R+3 | Filtración de claves (`.env`, Cloudinary, JWT) | Baja | Alto | Evitar: `.env` en `.gitignore`, claves solo en Render → Environment, nada secreto dentro de `client` | No ocurrió |
+| R+4 | Se agota el plan gratis de Cloudinary o de Neon | Baja | Medio | Aceptar y vigilar: fotos reducidas a 1200 px; revisar el uso en los dashboards | No ocurrió |
+| R+5 | Acceso no autorizado al panel de administrador | Baja | Alto | Evitar: cada ruta `/api/admin` revisa el rol en la base de datos (403 si no es administrador); probado con pruebas automáticas | Controlado (pruebas 7.1 y 7.2) |
+| R+6 | El servicio gratis de Render está dormido durante la presentación | Alta | Bajo | Mitigar: abrir la página 5 minutos antes de presentar | Controlado |
+| R+7 | Commits después de la hora de entrega (nota 0.0) | Media | Muy alto | Evitar: hora límite interna el domingo a las 18:00 para código y a las 21:00 para la wiki | Controlado |
+| R+8 | Un integrante no termina sus tareas a tiempo | Media | Alto | Mitigar: plan por días con reemplazos definidos para cada tarea | Ocurrió en la migración; se reasignaron tareas |
+
 
 ## Revisión al final del Sprint
 
