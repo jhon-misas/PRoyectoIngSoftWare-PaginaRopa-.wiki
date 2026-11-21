@@ -72,3 +72,30 @@ git push origin v0.5-avance2
 | Persona 1 | Jhon Misas | Revisar y aprobar los Pull Requests |
 | Persona 2 | David Mahecha | Crear Pull Requests |
 | Persona 3 | Catalina Troncoso | Crear Pull Requests |
+
+## Cambios de la versión final
+
+### Estructura del repositorio 
+
+- `client/`: interfaz de la tienda en **React + Vite**. Contiene `src/paginas` (una página por pantalla), `src/componentes` (encabezado, tarjeta de producto, ruta protegida), `src/api.js` (comunicación con la API), `src/sesion.jsx` (sesión del usuario) y `public/images`.
+- `backend/`: API en Express. Se agregaron `middleware/soloAdmin.js`, `routes/admin.js`, `cloudinary.js` y los scripts `sql/crear-bd.js` y `sql/crear-admin.js`.
+- `tests/api.test.js`: pruebas automáticas de la API (`npm test`).
+- La carpeta `frontend/` (HTML, CSS y JavaScript simples) se retiró al terminar la migración. Sigue disponible en el historial de Git, en los commits del segundo avance.
+
+### Gestión del cambio: migración a frameworks
+
+| Paso | Qué se hizo |
+| --- | --- |
+| Solicitud | El profesor pidió usar frameworks y un panel para que el administrador gestione productos sin tocar código |
+| Análisis | Se decidió migrar solo el frontend a React y conservar Express, la base de datos y el contrato de la API |
+| Registro | Milestone "Migración a frameworks y panel de administrador" con sus issues en el tablero |
+| Implementación | Una rama `feature/*` por tarea, Pull Request hacia `develop` y revisión cruzada |
+| Verificación | Pruebas manuales y automáticas (página [[Pruebas]]) |
+| Liberación | Pull Request final de `develop` a `main`; Render despliega `main` |
+
+### Líneas base (versiones)
+
+| Versión | Contenido | Dónde |
+| --- | --- | --- |
+| v1.0 | Segundo avance: tienda en HTML, CSS y JS con Express y PostgreSQL | Merge del PR #36 a `main` |
+| v2.0 | Entrega final: React, panel de administrador, Cloudinary, pruebas y documentación | Pull Request final a `main` y release `v2.0` |
