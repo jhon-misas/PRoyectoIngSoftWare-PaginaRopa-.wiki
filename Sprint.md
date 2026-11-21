@@ -7,7 +7,7 @@ Tablero del proyecto: https://github.com/users/jhon-misas/projects/5
 | Sprint 3 · Migración | 8 al 13 de noviembre de 2026 | Migrar el frontend a React y crear el panel de administrador con fotos en Cloudinary | PRs #37 a #52 |
 | Sprint 4 · Entrega final | 20 al 22 de noviembre de 2026 | Corrección de pendientes, diseño original, guía de instalación, arquitectura, pruebas, wiki y diapositivas | Versión v2.0 en `main` |
 
-### Sprint 4: tareas
+
 
 ## Sprint 4: tareas
 
