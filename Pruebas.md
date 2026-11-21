@@ -46,10 +46,11 @@ Para probar la página publicada se agrega en el `.env` `BASE_URL=https://wut-fo
 
 Hechas en **https://wut-force-armour.onrender.com**. **PC** = Chrome en computador. **Cel** = navegador del celular con datos móviles.
 
+
 | ID | HU | Caso | Pasos | Resultado esperado | PC | Cel | Evidencia |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| PM-01 | HU008 | Página principal | Abrir la dirección pública | Se ve el encabezado con el lobo, la franja de envío gratis, la portada con el logo WUT y el botón CATÁLOGO | | | |
-| PM-02 | HU009 | Menú de colecciones | Clic en ☰ | Se abre el panel con MUJER, HOMBRE y ACCESORIOS; la X lo cierra | | |Ver PM.01 |
+| PM-01 | HU008 | Página principal | Abrir la dirección pública | Se ve el encabezado con el lobo, la franja de envío gratis, la portada con el logo WUT y el botón CATÁLOGO | | | [ver] (#pm-01) |
+| PM-02 | HU009 | Menú de colecciones | Clic en ☰ | Se abre el panel con MUJER, HOMBRE y ACCESORIOS; la X lo cierra | | | |
 | PM-03 | HU010 | Navegar por categoría | Menú → Conjuntos | El título dice CONJUNTOS y solo salen conjuntos | | | |
 | PM-04 | HU013 | Catálogo completo | Clic en CATÁLOGO | Se ven todos los productos con foto, nombre, colores, precio y tallas | | | |
 | PM-05 | HU013 | Producto agotado | Ver un producto sin stock en el catálogo | Muestra AGOTADO | | | |
@@ -89,9 +90,12 @@ Hechas en **https://wut-force-armour.onrender.com**. **PC** = Chrome en computad
 Resultado: ✅ pasó · ❌ falló (explicar en la columna Evidencia y en "Errores encontrados").
 
 ### Evidencias
-**PM-01 · Página principal**
+#### PM-01
+Página principal
 
 <img width="700" alt="PM-01" src="https://github.com/user-attachments/assets/8c2499e7-c5dd-4264-a560-0eae7b6c4c13" />
+
+
 
 
 
