@@ -89,11 +89,19 @@ Hechas en **https://wut-force-armour.onrender.com**. **PC** = Chrome en computad
 
 Resultado: ✅ pasó · ❌ falló (explicar en la columna Evidencia y en "Errores encontrados").
 
-### Evidencias
+### Evidencias PC 
 #### PM-01
 Página principal
 
 <img width="700" alt="PM-01" src="https://github.com/user-attachments/assets/8c2499e7-c5dd-4264-a560-0eae7b6c4c13" />
+
+### PM-02 
+Menú de colecciones 
+
+<img width="700" alt="PM-02" src="https://github.com/user-attachments/assets/5b112629-fdfb-40b3-810b-956989886a28" />
+
+
+
 
 
 
