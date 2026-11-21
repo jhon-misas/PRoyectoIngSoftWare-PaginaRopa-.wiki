@@ -49,26 +49,26 @@ Hechas en **https://wut-force-armour.onrender.com**. **PC** = Chrome en computad
 
 | ID | HU | Caso | Pasos | Resultado esperado | PC | Cel | Evidencia |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| PM-01 | HU008 | Página principal | Abrir la dirección pública | Se ve el encabezado con el lobo, la franja de envío gratis, la portada con el logo WUT y el botón CATÁLOGO |Si | | [Ver](#pm-01) |
-| PM-02 | HU009 | Menú de colecciones | Clic en ☰ | Se abre el panel con MUJER, HOMBRE y ACCESORIOS; la X lo cierra |Si | |[Ver](#pm-02) |
+| PM-01 | HU008 | Página principal | Abrir la dirección pública | Se ve el encabezado con el lobo, la franja de envío gratis, la portada con el logo WUT y el botón CATÁLOGO |Si |si | [Ver](#pm-01) |
+| PM-02 | HU009 | Menú de colecciones | Clic en ☰ | Se abre el panel con MUJER, HOMBRE y ACCESORIOS; la X lo cierra |Si |si |[Ver](#pm-02) |
 | PM-03 | HU010 | Navegar por categoría | Menú → Conjuntos | El título dice CONJUNTOS y solo salen conjuntos |Si | |[Ver](#pm-03) |
-| PM-04 | HU013 | Catálogo completo | Clic en CATÁLOGO | Se ven todos los productos con foto, nombre, colores, precio y tallas | | |[Ver](#pm-04) |
-| PM-05 | HU013 | Producto agotado | Ver un producto sin stock en el catálogo | Muestra AGOTADO | | |[Ver](#pm-05) |
-| PM-06 | HU002 | Detalle de producto | Clic en un producto | Foto grande, nombre, precio, descripción, material, disponibilidad y selector de talla | | |[Ver](#pm-06) |
-| PM-07 | HU002 | Producto inexistente | Abrir /producto/99999 | Mensaje "Producto no encontrado" y enlace al catálogo | | | [Ver](#pm-07)|
-| PM-08 | HU003 | Registro con contraseña corta | Crear cuenta con contraseña de 5 caracteres | Mensaje de mínimo 8 caracteres; no se crea la cuenta | | |[Ver](#pm-08) |
-| PM-09 | HU003 | Registro correcto | Crear cuenta con datos válidos | Lleva a iniciar sesión con el aviso "Cuenta creada" | | |[Ver](#pm-09) |
-| PM-10 | HU003 | Correo repetido | Registrar otra vez el mismo correo | Mensaje "Correo ya registrado" | | |[Ver](#pm-010) |
-| PM-11 | HU004 | Login incorrecto | Entrar con contraseña equivocada | Mensaje "Datos incorrectos" | | |[Ver](#pm-11) |
-| PM-12 | HU004 | Login correcto | Entrar con la cuenta creada | Vuelve a la tienda; el menú dice "Hola, nombre" y "Cerrar sesión" | | |[Ver](#pm-12) |
-| PM-13 | HU004 | Sesión al recargar | Recargar con F5 | La sesión sigue abierta | | |funciona |
+| PM-04 | HU013 | Catálogo completo | Clic en CATÁLOGO | Se ven todos los productos con foto, nombre, colores, precio y tallas |si |si |[Ver](#pm-04) |
+| PM-05 | HU013 | Producto agotado | Ver un producto sin stock en el catálogo | Muestra AGOTADO |si |si |[Ver](#pm-05) |
+| PM-06 | HU002 | Detalle de producto | Clic en un producto | Foto grande, nombre, precio, descripción, material, disponibilidad y selector de talla |si |si |[Ver](#pm-06) |
+| PM-07 | HU002 | Producto inexistente | Abrir /producto/99999 | Mensaje "Producto no encontrado" y enlace al catálogo |si |si | [Ver](#pm-07)|
+| PM-08 | HU003 | Registro con contraseña corta | Crear cuenta con contraseña de 5 caracteres | Mensaje de mínimo 8 caracteres; no se crea la cuenta |si |si |[Ver](#pm-08) |
+| PM-09 | HU003 | Registro correcto | Crear cuenta con datos válidos | Lleva a iniciar sesión con el aviso "Cuenta creada" |si |si |[Ver](#pm-09) |
+| PM-10 | HU003 | Correo repetido | Registrar otra vez el mismo correo | Mensaje "Correo ya registrado" |si |si |[Ver](#pm-010) |
+| PM-11 | HU004 | Login incorrecto | Entrar con contraseña equivocada | Mensaje "Datos incorrectos" |si |si |[Ver](#pm-11) |
+| PM-12 | HU004 | Login correcto | Entrar con la cuenta creada | Vuelve a la tienda; el menú dice "Hola, nombre" y "Cerrar sesión" |si |si |[Ver](#pm-12) |
+| PM-13 | HU004 | Sesión al recargar | Recargar con F5 | La sesión sigue abierta |si |si |funciona |
 | PM-14 | HU006 | Agregar sin sesión | Cerrar sesión → producto → Agregar | Manda a iniciar sesión y, al entrar, vuelve al mismo producto |si |si |funciona |
 | PM-15 | HU006 | Agregar al carrito | Elegir talla → AGREGAR AL CARRITO | Mensaje "Agregado al carrito" con enlace |si |si |[Ver](#pm-15) |
 | PM-16 | HU007 | Ver carrito | Ícono del carrito | Productos con foto, talla, precio, subtotal, envío $15.000 y total |si |si |[Ver](#pm-16) |
 | PM-17 | HU007 | Cambiar cantidad | Botones + y − | Cambian la cantidad y el total; − no baja de 1 |si |si |[Ver](#pm-17) |
-| PM-18 | HU007 | Eliminar del carrito | Botón Eliminar | Se quita el producto; vacío muestra "Tu carrito está vacío" | | |[Ver](#pm-18) |
+| PM-18 | HU007 | Eliminar del carrito | Botón Eliminar | Se quita el producto; vacío muestra "Tu carrito está vacío" |si |si |[Ver](#pm-18) |
 | PM-19 | HU012 | Pago con datos inválidos | Dirección corta o tarjeta de 5 dígitos | No deja pagar o muestra "Datos inválidos" |si |si |[Ver](#pm-19) |
-| PM-20 | HU012 | Pago con PSE | Elegir PSE | No pide datos de tarjeta | | |funciona |
+| PM-20 | HU012 | Pago con PSE | Elegir PSE | No pide datos de tarjeta |si |si |funciona |
 | PM-21 | HU012 | Pago correcto | Tarjeta 4111111111111111, 12/28, 123 | "¡PEDIDO CONFIRMADO!" con número de pedido; el carrito queda vacío | si|si |funciona |
 | PM-22 | — | Botón de WhatsApp | Clic en el botón verde | Abre WhatsApp con el número de la tienda |si |si |[Ver](#pm-22) |
 | PM-23 | Admin | Login del administrador | Entrar con el correo del administrador | Lleva al panel de productos |si |si |[Ver](#pm-23) |
