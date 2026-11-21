@@ -2,7 +2,7 @@ Tablero del proyecto: https://github.com/users/jhon-misas/projects/5
 
 | Sprint | Fechas | Objetivo | Resultado |
 | --- | --- | --- | --- |
-| Sprint 1 · Primer avance | ____ | Análisis y diseño: historias de usuario, mockups, diagramas ER, de clases y de secuencia | Documentación en la wiki |
+| Sprint 1 · Primer avance | 31 agosto - 13 septiembre de 2026 | Análisis y diseño: historias de usuario, mockups, diagramas ER, de clases y de secuencia | Documentación en la wiki |
 | Sprint 2 · Segundo avance | 16 al 20 de octubre de 2026 | Tienda funcional en HTML, CSS y JS con API Express, PostgreSQL y despliegue en Render (17 issues) | Versión v1.0 en `main` |
 | Sprint 3 · Migración | 8 al 13 de noviembre de 2026 | Migrar el frontend a React y crear el panel de administrador con fotos en Cloudinary | PRs #37 a #52 |
 | Sprint 4 · Entrega final | 20 al 22 de noviembre de 2026 | Corrección de pendientes, diseño original, guía de instalación, arquitectura, pruebas, wiki y diapositivas | Versión v2.0 en `main` |
