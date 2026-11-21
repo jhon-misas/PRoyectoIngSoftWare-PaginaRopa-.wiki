@@ -49,7 +49,7 @@ Hechas en **https://wut-force-armour.onrender.com**. **PC** = Chrome en computad
 
 | ID | HU | Caso | Pasos | Resultado esperado | PC | Cel | Evidencia |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| PM-01 | HU008 | Página principal | Abrir la dirección pública | Se ve el encabezado con el lobo, la franja de envío gratis, la portada con el logo WUT y el botón CATÁLOGO | | | [ver] (#pm-01) |
+| PM-01 | HU008 | Página principal | Abrir la dirección pública | Se ve el encabezado con el lobo, la franja de envío gratis, la portada con el logo WUT y el botón CATÁLOGO | | | [Ver](#pm-01) |
 | PM-02 | HU009 | Menú de colecciones | Clic en ☰ | Se abre el panel con MUJER, HOMBRE y ACCESORIOS; la X lo cierra | | | |
 | PM-03 | HU010 | Navegar por categoría | Menú → Conjuntos | El título dice CONJUNTOS y solo salen conjuntos | | | |
 | PM-04 | HU013 | Catálogo completo | Clic en CATÁLOGO | Se ven todos los productos con foto, nombre, colores, precio y tallas | | | |
