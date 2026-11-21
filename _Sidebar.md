@@ -39,3 +39,6 @@
 ## Despliegue
 * [Render](https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Despliegue)
 
+## Riesgos y dificultades
+* [RYD] (https://github.com/jhon-misas/PRoyectoIngSoftWare-PaginaRopa-/wiki/Retos-y-dificultades)
+
