@@ -69,7 +69,7 @@ Hechas en **https://wut-force-armour.onrender.com**. **PC** = Chrome en computad
 | PM-18 | HU007 | Eliminar del carrito | Botón Eliminar | Se quita el producto; vacío muestra "Tu carrito está vacío" |si |si |[Ver](#pm-18) |
 | PM-19 | HU012 | Pago con datos inválidos | Dirección corta o tarjeta de 5 dígitos | No deja pagar o muestra "Datos inválidos" |si |si |[Ver](#pm-19) |
 | PM-20 | HU012 | Pago con PSE | Elegir PSE | No pide datos de tarjeta |si |si |funciona |
-| PM-21 | HU012 | Pago correcto | Tarjeta 4111111111111111, 12/28, 123 | "¡PEDIDO CONFIRMADO!" con número de pedido; el carrito queda vacío | si|si |funciona |
+| PM-21 | HU012 | Pago correcto | Tarjeta 4111111111111111, 12/28, 123 | "¡PEDIDO CONFIRMADO!" con número de pedido; el carrito queda vacío | si|si |[Ver](#pm-21) |
 | PM-22 | — | Botón de WhatsApp | Clic en el botón verde | Abre WhatsApp con el número de la tienda |si |si |[Ver](#pm-22) |
 | PM-23 | Admin | Login del administrador | Entrar con el correo del administrador | Lleva al panel de productos |si |si |[Ver](#pm-23) |
 | PM-24 | Admin | Cliente intenta entrar al panel | Con sesión de cliente, escribir /admin | Lo devuelve al inicio |si |si |funciona |
