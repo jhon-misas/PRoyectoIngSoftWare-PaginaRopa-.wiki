@@ -35,11 +35,11 @@ Para probar la página publicada se agrega en el `.env` `BASE_URL=https://wut-fo
 
 | Ejecución | Fecha | Dónde | Pasaron | Fallaron | Omitidas |
 | --- | --- | --- | --- | --- | --- |
-| 1 | __/11/2026 | Local (http://localhost:3000) | __ | __ | __ |
-| 2 | __/11/2026 | Render (https://wut-force-armour.onrender.com) | __ | __ | __ |
+| 1 | __/11/2026 | Local (http://localhost:3000) | 35 | 0 | 7 |
+| 2 | __/11/2026 | Render (https://wut-force-armour.onrender.com) | 38 | 0 | 4 |
 
-![Resultado de npm test](PEGAR-AQUÍ-LA-CAPTURA-DE-LA-TERMINAL)
-
+![Resultado de npm test local:](blob:https://web.whatsapp.com/a0e382e9-d8e7-4933-89ff-a751df43f279)
+![Resultado de npm test render:](blob:https://web.whatsapp.com/4a6a7456-c240-4a83-bfb7-b35babab4e2b)
 ---
 
 ### 2. Pruebas manuales
