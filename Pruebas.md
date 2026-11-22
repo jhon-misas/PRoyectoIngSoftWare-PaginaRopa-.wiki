@@ -87,7 +87,6 @@ Hechas en **https://wut-force-armour.onrender.com**. **PC** = Chrome en computad
 | PM-36 | Pago | Pago con Nequi de prueba | Pago en línea → Nequi → número 3991111111 | "¡PAGO APROBADO!" |si |si |funciona |
 | PM-37 | Pago | Contra entrega | Pagar → Contra entrega | "¡PEDIDO CONFIRMADO!" sin pasar por Wompi; el carrito queda vacío |si |si |funciona |
 
-Resultado: ✅ pasó · ❌ falló (explicar en la columna Evidencia y en "Errores encontrados").
 
 ### Evidencias PC 
 #### PM-01
