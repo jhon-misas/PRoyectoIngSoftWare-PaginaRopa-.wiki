@@ -38,8 +38,8 @@ Para probar la página publicada se agrega en el `.env` `BASE_URL=https://wut-fo
 | 1 | __/11/2026 | Local (http://localhost:3000) | 35 | 0 | 7 |
 | 2 | __/11/2026 | Render (https://wut-force-armour.onrender.com) | 38 | 0 | 4 |
 
-![Resultado de npm test local:](<img width="953" height="561" alt="WhatsApp Image 2026-11-21 at 3 56 04 PM" src="https://github.com/user-attachments/assets/f7324d18-d29e-40ed-a045-d6fa0f9406fc" />)
-![Resultado de npm test render:](<img width="937" height="578" alt="WhatsApp Image 2026-11-21 at 3 46 21 PM" src="https://github.com/user-attachments/assets/a78d69dc-d016-48d2-967e-7d8a9330f950" />)
+![Resultado de npm test local:](<img width="937" height="578" alt="image" src="https://github.com/user-attachments/assets/5022fe8a-183a-4be1-8565-991d20c3b5bf" />)
+![Resultado de npm test render:](<img width="953" height="561" alt="image" src="https://github.com/user-attachments/assets/f5db9ca2-ea55-4e1c-a375-3914aa2011e3" />)
 ---
 
 ### 2. Pruebas manuales
